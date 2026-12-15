@@ -1,0 +1,45 @@
+The Pressure Specialist
+Roof Estimate
+Enter a home address. The estimator looks up the listing details (living area, stories, garage) and turns them into roof square footage and a price.
+
+Estimate roof
+
+
+Home details
+Living area (sq ft)
+Heated square footage
+
+Stories
+11.523
+Attached garage
+Usually under the same roof
+None / detached1-car2-car3-car
+Roof pitch
+Rise per 12" of run
+
+Eave overhang
+Adds to the footprint
+Small (~1 ft)Typical (~1.5 ft)Large (2 ft+)
+Waste / complexity
+10% simple gable, 15%+ hip or cut-up
+0%10%15%20%
+Roof estimate
+–
+sq ft of roof surface, including waste
+Footprint (ground floor + garage)
+–
+With overhang
+–
+Pitch multiplier
+–
+Roof surface (no waste)
+–
+Roofing squares (100 sq ft)
+–
+Price per sq ft
+$
+
+Estimated job cost
+$0
+
+A rough estimate from listing data and typical house shapes, not a measurement. Confirm with an on-site or satellite measurement before quoting.
